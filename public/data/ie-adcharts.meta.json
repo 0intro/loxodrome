@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-11-30T10:45:59.149Z",
+  "source": "AirNav Ireland eAIP AIRAC/2026-11-26-AIRAC",
+  "effective": "2026-11-26T00:00:00.000Z",
+  "edition": "AIRAC/2026-11-26-AIRAC",
+  "base": "https://www.airnav.ie/AIRAC/2026-11-26-AIRAC/",
+  "cycleLag": 0,
+  "confirmed": true,
+  "resolvedBy": "cycle index, confirmed by the cycle index",
+  "lang": "en-IE",
+  "aerodromes": 21,
+  "heliports": 0,
+  "withCharts": 9,
+  "withVac": 8,
+  "charts": 137,
+  "byFamily": {
+    "ADC": 9,
+    "AOC": 12,
+    "APDC": 4,
+    "ATCSMAC": 3,
+    "IAC": 54,
+    "PATC": 7,
+    "SID": 28,
+    "STAR": 12,
+    "VAC": 8
+  },
+  "linkCheck": "6/6"
+}

@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-11-30T10:44:09.511Z",
+  "source": "LFV Digital AIM WFS",
+  "sourceSha256": "9dfe6a16ae41a003256324a32693512b0d9733523ee172a41c257ecb2344c242",
+  "effective": "2026-11-26T00:00:00.000Z",
+  "airspaceCount": 406,
+  "skippedNoBoundary": 0,
+  "skippedNoProjection": 0,
+  "skippedNoType": 0,
+  "skippedNonBaseline": 0,
+  "unresolvedXlinks": 0,
+  "unresolvedGeometryXlinks": 0,
+  "multiComponentAirspaces": 0,
+  "counts": {
+    "ATZ": 2,
+    "CBA": 1,
+    "CTR": 43,
+    "D": 20,
+    "DLG-ATS": 28,
+    "R": 170,
+    "RMZ": 28,
+    "TMA": 104,
+    "TRA": 10
+  },
+  "bbox": [
+    10.57,
+    54.262,
+    24.779,
+    69.06
+  ],
+  "eaip": "AIRAC AIP AMDT 7-2026_2026_11_26",
+  "noGeometry": 0,
+  "datumFromEaip": 4
+}

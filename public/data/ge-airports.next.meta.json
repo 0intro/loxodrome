@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-11-30T10:48:11.511Z",
+  "source": "UG_AIP_DS_FULL_20261224_AIRAC.xml",
+  "sourceSha256": "b66a69d95ae7a2eb8d211e69dbd2d02cc90f1de57beb797485a2eece9a3b8bab",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "ahpCount": 7,
+  "runwayCount": 8,
+  "militaryCount": 1,
+  "radioCount": 17,
+  "transitionAltCount": 3,
+  "phones": {
+    "aerodromes": 7,
+    "entries": 38,
+    "units": {
+      "AD": 14,
+      "AFIS": 4,
+      "APP": 3,
+      "ATIS": 3,
+      "FIS": 1,
+      "MET": 7,
+      "TWR": 6
+    }
+  },
+  "counts": {
+    "large_airport": 3,
+    "small_airport": 4
+  },
+  "bbox": [
+    41.599,
+    41.61,
+    45.509,
+    43.055
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-11-30T10:44:12.125Z",
+  "source": "LFV Digital AIM WFS",
+  "sourceSha256": "d338871cae163379e95f35dac6b9a1722ed1439b91ad791e9fde195b97f34efe",
+  "effective": "2026-11-26T00:00:00.000Z",
+  "ahpCount": 181,
+  "runwayCount": 0,
+  "militaryCount": 0,
+  "radioCount": 0,
+  "transitionAltCount": 0,
+  "counts": {
+    "heliport": 42,
+    "small_airport": 139
+  },
+  "bbox": [
+    11.315,
+    55.024,
+    23.069,
+    67.851
+  ]
+}

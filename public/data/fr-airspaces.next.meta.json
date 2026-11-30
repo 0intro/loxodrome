@@ -1,0 +1,107 @@
+{
+  "generatedAt": "2026-11-30T10:44:01.231Z",
+  "source": "AIXM4.5_all_FR_OM_2026-12-24.xml",
+  "sourceSha256": "4c035f3bb589bd453bcea62b6a0411af8f67b0ada4ad1f3db195f76dba290c2b",
+  "effective": "2026-12-24T00:00:00.000+01:00",
+  "airspaceCount": 3833,
+  "skippedNoBoundary": 125,
+  "skippedNoClassify": 0,
+  "sameExtentCount": 90,
+  "borderStitched": 410,
+  "borderChords": 1,
+  "borderSpikes": 1,
+  "pointRings": {
+    "AEROBATIC": 290,
+    "BALLOON": 7,
+    "D": 1,
+    "GLIDER": 57,
+    "MODEL": 1167,
+    "PARACHUTE": 172,
+    "PARAGLIDER": 78,
+    "R": 1,
+    "UAS": 38
+  },
+  "axisRings": {
+    "AEROBATIC": 9
+  },
+  "withRadio": 674,
+  "siaSectorMappedCount": 250,
+  "siaSectorInjectCount": 6,
+  "siaTMASectorCount": 189,
+  "siaActiviteFilled": 9,
+  "siaActiviteNarrowed": 29,
+  "siaActiviteRefused": 0,
+  "counts": {
+    "AEROBATIC": 300,
+    "BALLOON": 7,
+    "CTA": 80,
+    "CTR": 117,
+    "D": 130,
+    "DLG-ATS": 120,
+    "FBZ": 110,
+    "FIC": 8,
+    "FIR": 9,
+    "FRA": 9,
+    "GLIDER": 57,
+    "LTA": 19,
+    "MODEL": 1176,
+    "OCA": 3,
+    "P": 116,
+    "PARACHUTE": 174,
+    "PARAGLIDER": 82,
+    "R": 628,
+    "RMZ": 23,
+    "SIV": 102,
+    "TMA": 462,
+    "TMZ": 8,
+    "TMZ-RMZ": 1,
+    "TRA": 45,
+    "UAS": 38,
+    "UIR": 4,
+    "UTA": 5
+  },
+  "bbox": [
+    -157,
+    -30,
+    170.5,
+    51.117
+  ],
+  "bboxes": [
+    [
+      -157,
+      -30,
+      -120,
+      3.5
+    ],
+    [
+      -65,
+      2.113,
+      -35,
+      22.3
+    ],
+    [
+      -57.039,
+      46.187,
+      -55.353,
+      47.354
+    ],
+    [
+      -8.75,
+      39,
+      10.7,
+      51.117
+    ],
+    [
+      40,
+      -30,
+      57,
+      -10
+    ],
+    [
+      161.25,
+      -24.005,
+      170.5,
+      -14
+    ]
+  ]
+}

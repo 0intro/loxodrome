@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-11-30T10:45:52.979Z",
+  "source": "LE_Amdt_A_2026_11_AIP_DS_FULL_Airspace.xml",
+  "sourceSha256": "8b1fef607959e941eabb6bd1f9ba65025ea4415a7c328a989c5d761bfe9cdb8d",
+  "effective": "",
+  "airspaceCount": 650,
+  "skippedNoBoundary": 0,
+  "skippedNoProjection": 6,
+  "skippedNoType": 81,
+  "skippedTiledWholes": 5,
+  "skippedCoveredParts": 4,
+  "skippedNonBaseline": 0,
+  "unresolvedXlinks": 0,
+  "unresolvedGeometryXlinks": 0,
+  "multiComponentAirspaces": 3,
+  "limitRefsFromLayers": 410,
+  "limitsWithoutRef": 326,
+  "counts": {
+    "ATZ": 50,
+    "CTA": 17,
+    "CTR": 49,
+    "D": 102,
+    "FBZ": 13,
+    "FIR": 3,
+    "P": 15,
+    "R": 54,
+    "RMZ": 8,
+    "TMA": 296,
+    "TRA": 25,
+    "TSA": 14,
+    "UIR": 4
+  },
+  "bbox": [
+    -25,
+    19,
+    4.692,
+    45.028
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-11-30T10:47:59.217Z",
+  "source": "Avians Iceland eAIP A_01-2027_2027_01_21",
+  "sourceSha256": "785d2ff51e0b25648ab0a210cd76c51266f4639fb91e82a9bb9f68b218f95d4c",
+  "effective": "2027-01-21T00:00:00.000Z",
+  "aerodromeCount": 53,
+  "heliportCount": 0,
+  "skippedNotes": 0,
+  "counts": {
+    "email": 34,
+    "operator": 53,
+    "phone": 102,
+    "remark": 12,
+    "web": 1
+  }
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SiaExport>
+  <Situation>
+    <AdS>
+      <Ad pk="1" lk="[LF][PG]">
+        <AdCode>PG</AdCode>
+        <AdTel>01 48 62 02 59</AdTel>
+        <MetRem>TEL MET (IFR) : 01 74 04 18 05.</MetRem>
+        <HorAtsTxt>Voir / see AD 2 LFPG.18</HorAtsTxt>
+      </Ad>
+    </AdS>
+    <ServiceS>
+      <Service pk="2" lk="[LF][PG][ATIS CHARLES DE GAULLE .]">
+        <Ad pk="1" lk="[LF][PG]"/>
+      </Service>
+    </ServiceS>
+    <FrequenceS>
+      <Frequence pk="3" lk="[LF][PG][ATIS CHARLES DE GAULLE .][127.130]">
+        <Service pk="2" lk="[LF][PG][ATIS CHARLES DE GAULLE .]"/>
+        <Frequence>127.130</Frequence>
+        <Remarque>Diffusion des paramètres de DEP et ARR (EN)/ARR-DEP parameters broadcasting(EN).#Canal 8.33</Remarque>
+      </Frequence>
+      <Frequence pk="4" lk="[LF][PN][ATIS TOUSSUS .][127.480]">
+        <Service pk="5" lk="[LF][PN][ATIS TOUSSUS .]"/>
+        <Frequence>127.480</Frequence>
+        <Remarque>TEL : 01 39 56 54 70</Remarque>
+      </Frequence>
+      <Frequence pk="6" lk="[LF][FIR PARIS][FIS PARIS Information][126.100]">
+        <Service pk="7" lk="[LF][FIR PARIS][FIS PARIS Information]"/>
+        <Frequence>126.100</Frequence>
+        <Remarque>TEL : 01 69 57 64 00</Remarque>
+      </Frequence>
+    </FrequenceS>
+  </Situation>
+</SiaExport>

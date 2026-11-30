@@ -1,0 +1,6 @@
+<en-US>
+Loxodrome now downloads its aeronautical data at the first start, about 25 MB, then offers each update the site publishes, a new AIRAC cycle included. Offline data keeps downloading with the screen off, and France's terrain comes as offline packs. SIGMETs on the map. Telephone numbers in the airport panel. Obstacle NOTAMs filtered by height. A new Account page. Report a problem at https://github.com/0intro/loxodrome/issues
+</en-US>
+<fr-FR>
+Loxodrome télécharge désormais ses données aéronautiques au premier lancement, environ 25 Mo, puis propose chaque mise à jour que le site publie, nouveau cycle AIRAC compris. Les données hors ligne se téléchargent écran éteint, et le relief de la France vient en paquets hors ligne. Les SIGMET sur la carte. Les numéros de téléphone dans le panneau de l’aérodrome. Les NOTAM d’obstacles filtrés par hauteur. Une nouvelle page Compte. Signalez un problème : https://github.com/0intro/loxodrome/issues
+</fr-FR>

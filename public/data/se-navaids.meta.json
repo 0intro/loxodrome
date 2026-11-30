@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-11-30T10:44:11.257Z",
+  "source": "LFV Digital AIM WFS",
+  "sourceSha256": "b17ccb5570d4255766d5cc2c7cd89e88a0d1b97b013a93aaecfa47680c2fd99f",
+  "effective": "2026-11-26T00:00:00.000Z",
+  "navaidCount": 1917,
+  "skippedNonBaseline": 0,
+  "unresolvedXlinks": 0,
+  "counts": {
+    "DME": 78,
+    "NDB": 53,
+    "VFR_REPORTING_POINT": 290,
+    "VOR": 1,
+    "VOR-DME": 22,
+    "WAYPOINT": 1473
+  },
+  "bbox": [
+    10.566,
+    54.805,
+    24.154,
+    68.834
+  ],
+  "noPosition": 0
+}

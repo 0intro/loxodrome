@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-11-30T11:26:35.888Z",
+  "source": "open flightmaps OFMX LI",
+  "sourceSha256": "04fd4a09d6525ac8e87e877f4601a2b72e7911c599f78dd25854398a37af74dd",
+  "effective": "2026-11-23T00:00:00.000Z",
+  "airspaceCount": 1308,
+  "skippedType": 22,
+  "skippedNoGeo": 2,
+  "natureRows": 328,
+  "borderStitched": 47,
+  "borderChords": 0,
+  "arcChords": 0,
+  "unitsRepaired": 7,
+  "counts": {
+    "ACTIVITY": 208,
+    "ATZ": 95,
+    "CBA": 2,
+    "CTA": 112,
+    "CTR": 112,
+    "D": 232,
+    "FIR": 3,
+    "GLIDER": 1,
+    "P": 277,
+    "PARACHUTE": 42,
+    "PARAGLIDER": 1,
+    "R": 130,
+    "RMZ": 50,
+    "TMA": 30,
+    "TRA": 12,
+    "TSA": 1
+  },
+  "bbox": [
+    6.626,
+    35.163,
+    19,
+    47.092
+  ]
+}

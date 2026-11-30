@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-11-30T10:43:48.529Z",
+  "source": "ef_efin_area1_obstdata_24_dec_2026.csv",
+  "sourceSha256": "ab1e94b0d17af25b3e96238677738c30c1872a51fcabca8e6fc2ca5c503db6c9",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "obstacleCount": 2693,
+  "litCount": 2562,
+  "skippedNonBaseline": 0,
+  "multiPartObstacles": 0,
+  "skippedTooShort": 0,
+  "unknownTypes": [],
+  "counts": {
+    "building": 9,
+    "chimney": 81,
+    "crane": 16,
+    "mast": 456,
+    "pylon": 3,
+    "tower": 4,
+    "windturbine": 2124
+  },
+  "bbox": [
+    19.549,
+    59.809,
+    30.934,
+    69.898
+  ]
+}

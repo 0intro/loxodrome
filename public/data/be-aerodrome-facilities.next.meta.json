@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-11-30T11:02:56.765Z",
+  "source": "skeyes eAIP 2026-12-24",
+  "sourceSha256": "21b094f1ddcffdd8fabf3bc0f71f1946b9e13dff0b33f7d08fe65e9a4c428f14",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "aerodromeCount": 165,
+  "heliportCount": 113,
+  "skippedNotes": 0,
+  "counts": {
+    "arrivalRoutes": 108,
+    "dimensions": 151,
+    "email": 123,
+    "fax": 47,
+    "operator": 165,
+    "phone": 140,
+    "powerSupply": 8,
+    "remark": 153,
+    "slope": 87,
+    "strength": 110,
+    "surface": 121
+  }
+}

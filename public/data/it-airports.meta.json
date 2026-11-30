@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-11-30T11:26:36.257Z",
+  "source": "open flightmaps OFMX LI",
+  "sourceSha256": "04fd4a09d6525ac8e87e877f4601a2b72e7911c599f78dd25854398a37af74dd",
+  "effective": "2026-11-23T00:00:00.000Z",
+  "ahpCount": 547,
+  "runwayCount": 568,
+  "militaryCount": 19,
+  "radioCount": 0,
+  "transitionAltCount": 0,
+  "counts": {
+    "heliport": 11,
+    "large_airport": 38,
+    "medium_airport": 30,
+    "small_airport": 468
+  },
+  "bbox": [
+    7.244,
+    36.722,
+    18.437,
+    46.884
+  ]
+}

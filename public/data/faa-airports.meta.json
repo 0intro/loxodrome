@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-11-30T10:44:28.999Z",
+  "source": "FAA AIS US_Airport + Runways + NASR 2026-10-29 ATC_ATIS, AWOS, APT_RMK",
+  "sourceSha256": "e302f34d08859b1e8d34fa78d95996bfa43ed632b8a81be38d538b6b077983f3",
+  "effective": "2026-10-29T00:00:00.000Z",
+  "ahpCount": 19352,
+  "runwayCount": 23069,
+  "militaryCount": 315,
+  "jointCount": 21,
+  "privateCount": 14275,
+  "icaoCount": 2658,
+  "skippedNoGeo": 0,
+  "skippedNonNasr": 206,
+  "unknownStatus": [],
+  "counts": {
+    "balloonport": 12,
+    "closed": 289,
+    "heliport": 5696,
+    "large_airport": 474,
+    "medium_airport": 2982,
+    "seaplane_base": 560,
+    "small_airport": 9339
+  },
+  "bbox": [
+    -177.382,
+    -14.332,
+    174.114,
+    76.534
+  ],
+  "bboxes": [
+    [
+      -177.382,
+      17.492,
+      -62.974,
+      76.534
+    ],
+    [
+      -170.712,
+      -14.332,
+      -169.423,
+      -14.184
+    ],
+    [
+      -162.067,
+      5.883,
+      -162.066,
+      5.884
+    ],
+    [
+      -14.394,
+      -7.97,
+      -14.393,
+      -7.969
+    ],
+    [
+      72.412,
+      -7.314,
+      72.413,
+      -7.313
+    ],
+    [
+      134.15,
+      5.356,
+      171.917,
+      19.283
+    ],
+    [
+      173.175,
+      52.712,
+      174.114,
+      52.833
+    ]
+  ],
+  "phones": {
+    "aerodromes": 16321,
+    "entries": 21967,
+    "units": {
+      "ACS": 10873,
+      "APP": 8341,
+      "ATIS": 156,
+      "ATS": 3,
+      "FIS": 1,
+      "MET": 2476,
+      "TWR": 117
+    }
+  }
+}

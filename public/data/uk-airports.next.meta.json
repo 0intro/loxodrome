@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-11-30T10:43:54.821Z",
+  "source": "EG_AIP_DS_FULL_20261224.xml",
+  "sourceSha256": "098eb8a97bb7f8627657b73669078c42265474edd7afdb20a136e24b4870c465",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "ahpCount": 121,
+  "runwayCount": 230,
+  "militaryCount": 0,
+  "radioCount": 318,
+  "transitionAltCount": 93,
+  "phones": {
+    "aerodromes": 121,
+    "entries": 263,
+    "units": {
+      "A/A": 4,
+      "AD": 171,
+      "AFIS": 4,
+      "APP": 1,
+      "ATIS": 20,
+      "ATS": 56,
+      "MET": 4,
+      "TWR": 3
+    }
+  },
+  "counts": {
+    "heliport": 5,
+    "large_airport": 12,
+    "medium_airport": 52,
+    "small_airport": 52
+  },
+  "bbox": [
+    -7.652,
+    49.207,
+    1.283,
+    60.193
+  ]
+}

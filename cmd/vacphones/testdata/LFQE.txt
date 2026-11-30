@@ -1,0 +1,25 @@
+  APPROCHE A VUE                                                                   Usage restreint
+                                                                                   Restricted use
+                                                                                                                                               ETAIN ROUVRES
+  Visual approach                                                                                                                             AD 2 LFQE APP 01
+                                                                                    02 OCT 2025
+                                                                                                                            ALT AD : 760 (27 hPa)                                                    LFQE
+                                                                                                                            LAT : 49 13 45 N                                                        VAR : 3°E
+                                                                                                                            LONG : 005 40 34 E                                                       (2025)
+  APP : ETAIN Approche/Approach 120.125 - 374.125
+  TWR : 118.950                                                                                                                                                                 VDF
+  GND (SOL) : 138.100                                                                                                                                         ILS RWY 01 : MCY 110.5
+                                                                                          T
+                                                                                   1470        T          1522                                                                                      A3
+                                                                                                                                                                                    0
+
+2 - ATS : Activable H24
+           Activité réelle connue de / Real activity known by : ETAIN APP ou RAI 120.125
+           HNO : O/R le dernier jour ouvrable avant 1100 / O/R the last working day before 1100
+           SAM, DIM et JF : O/R le dernier jour ouvrable avant 1100 /
+           SAT, SUN and HOL : O/R the last working day before 1100
+           chef CLA  03 29 87 83 52 - 863 552 8352
+           TWR              Principal :  03 29 87 82 51
+           		               Secondaire :  03 29 87 82 74
+           		               Secours :  03 54 65 80 97
+3 - VFR de nuit / Night VFR : Non agréé / Not approved

@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-11-30T11:26:36.175Z",
+  "source": "open flightmaps OFMX LI",
+  "sourceSha256": "04fd4a09d6525ac8e87e877f4601a2b72e7911c599f78dd25854398a37af74dd",
+  "effective": "2026-11-23T00:00:00.000Z",
+  "zoneCount": 328,
+  "skippedNoGeo": 0,
+  "counts": {
+    "NATURE": 328
+  },
+  "bbox": [
+    6.95,
+    37.116,
+    17.799,
+    46.594
+  ]
+}

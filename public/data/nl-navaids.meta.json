@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-11-30T10:48:30.645Z",
+  "source": "LVNL Navaid + Waypoints FeatureServers",
+  "sourceSha256": "a96dc86b5cc72e1df1972f2b6fed887daf767ed8364a5cf306be0f6ed3a52424",
+  "effective": "2026-11-26T00:00:00.000Z",
+  "navaidCount": 493,
+  "skippedNonBaseline": 0,
+  "unresolvedXlinks": 0,
+  "counts": {
+    "DME": 7,
+    "ILS-DME": 26,
+    "NDB": 1,
+    "TACAN": 6,
+    "VFR_REPORTING_POINT": 72,
+    "VOR-DME": 4,
+    "WAYPOINT": 377
+  },
+  "bbox": [
+    3.903,
+    50.777,
+    7.064,
+    53.48
+  ]
+}

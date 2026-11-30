@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-11-30T10:48:06.950Z",
+  "source": "LVNL Netherlands eAIP AIRAC AMDT 13-2026_2026_12_24",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "edition": "AIRAC AMDT 13-2026_2026_12_24",
+  "base": "https://eaip.lvnl.nl/AIRAC%20AMDT%2013-2026_2026_12_24/",
+  "cycleLag": 0,
+  "confirmed": false,
+  "lang": "en-GB",
+  "aerodromes": 21,
+  "heliports": 3,
+  "withCharts": 24,
+  "withVac": 24,
+  "charts": 215,
+  "byFamily": {
+    "ADC": 23,
+    "AOC": 13,
+    "APDC": 10,
+    "ATCSMAC": 5,
+    "GMC": 9,
+    "IAC": 59,
+    "MISC": 2,
+    "PATC": 7,
+    "SID": 41,
+    "STAR": 9,
+    "VAC": 37
+  },
+  "miscTitles": [
+    "Area navigation transition RWY 36R",
+    "AREA ARR.pdf"
+  ],
+  "linkCheck": "6/6"
+}

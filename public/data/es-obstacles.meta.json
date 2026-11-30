@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-11-30T10:46:31.460Z",
+  "source": "LE_Amdt_2015_258_AIP_DS_FULL_Obstacles_LELC.xml+LE_Amdt_2019_314_AIP_DS_FULL_Obstacles_GECE.xml+LE_Amdt_2024_386_AIP_DS_FULL_Obstacles_LEVD.xml (+48 more)",
+  "sourceSha256": "a2918b6723de5ff93efa92c69e046ea89eb3ddaaa8fe2ab2087ec3ccd2d7e39f",
+  "effective": "",
+  "obstacleCount": 21361,
+  "litCount": 6502,
+  "skippedNonBaseline": 0,
+  "multiPartObstacles": 0,
+  "skippedTooShort": 164628,
+  "repeatedRows": 214,
+  "unknownTypes": [],
+  "counts": {
+    "antenna": 2058,
+    "bridge": 20,
+    "building": 1783,
+    "cable": 1552,
+    "chimney": 472,
+    "crane": 525,
+    "derrick": 1,
+    "lighthouse": 3,
+    "other": 3392,
+    "powerplant": 1,
+    "pylon": 315,
+    "silo": 34,
+    "tower": 1009,
+    "watertower": 1,
+    "windturbine": 10195
+  },
+  "bbox": [
+    -17.923,
+    27.78,
+    4.293,
+    43.696
+  ]
+}

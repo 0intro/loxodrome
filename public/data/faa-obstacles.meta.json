@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-11-30T10:44:55.504Z",
+  "source": "FAA Digital Obstacle File (\u003e= 500 ft AGL)",
+  "sourceSha256": "2814b6cc29bf241a8b26dc314b9fccd3a069fa3902fe6aded32f4f3b0e2486ca",
+  "effective": "2026-10-29T00:00:00.000Z",
+  "floorFt": 500,
+  "obstacleCount": 24569,
+  "litCount": 22781,
+  "skippedNoGeo": 0,
+  "unknownTypes": [],
+  "counts": {
+    "bridge": 32,
+    "building": 835,
+    "cable": 235,
+    "chimney": 318,
+    "crane": 13,
+    "mast": 18,
+    "other": 12,
+    "powerplant": 4,
+    "pylon": 21,
+    "silo": 1,
+    "tower": 4086,
+    "windturbine": 18994
+  },
+  "bbox": [
+    -158.154,
+    15.021,
+    -57.712,
+    61.423
+  ],
+  "bboxes": [
+    [
+      -158.154,
+      19.717,
+      -155.885,
+      21.673
+    ],
+    [
+      -152.538,
+      57.781,
+      -149.874,
+      61.423
+    ],
+    [
+      -132.232,
+      15.021,
+      -57.712,
+      58.451
+    ]
+  ]
+}

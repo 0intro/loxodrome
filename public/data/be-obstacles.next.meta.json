@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-11-30T11:02:57.342Z",
+  "source": "skeyes eAIP 2026-12-24",
+  "sourceSha256": "21b094f1ddcffdd8fabf3bc0f71f1946b9e13dff0b33f7d08fe65e9a4c428f14",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "obstacleCount": 151,
+  "litCount": 0,
+  "skippedNonBaseline": 0,
+  "multiPartObstacles": 0,
+  "skippedTooShort": 0,
+  "unknownTypes": [],
+  "counts": {
+    "building": 3,
+    "mast": 4,
+    "tower": 4,
+    "windturbine": 140
+  },
+  "bbox": [
+    3.386,
+    49.463,
+    6.498,
+    50.727
+  ]
+}

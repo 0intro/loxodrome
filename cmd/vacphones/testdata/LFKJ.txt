@@ -1,0 +1,51 @@
+APPROCHE A VUE                                                      Ouvert à la CAP                 AJACCIO NAPOLEON BONAPARTE
+                                                                    Public air traffic
+Visual approach                                                                                                  AD 2 LFKJ APP 01
+                                                                          17 APR 25
+                                                                                  ALT FATO : 10 (1 hPa) ALT AD : 19 (1 hPa)
+                                                                                  LAT : 41 55 25 N      LAT : 41 55 26 N       LFKJ
+                                                                                                                            VAR : 3°E (2020)
+                                                                                  LONG : 008 47 43 E    LONG : 008 48 09 E
+FIS : 119.825
+ATIS 126.930    04 95 23 59 85
+APP : AJACCIO Approche / Approach 121.050 - 127.780
+TWR : 118.075                                                                                                                                                           VDF
+GND (SOL) : 121.705                                                                                                                                  ILS/DME RWY 02 AC 110.3
+                                     Cargèse                                                                                                                                                             ini
+
+Panne de radiocommunication :                               Radiocommunication failure :
+Si possible, utiliser un téléphone portable pour appeler    If possible, use GSM to call TWR : (+33)4 95 23 59 60
+la Tour au : (+33)4 95 23 59 60
+ARRIVEE                                                     ARRIVAL
+Avant d’avoir reçu la clairance de pénétrer dans l’espace   Before having received the clearance to enter in D
+D : ne pas pénétrer.                                        airspace : do not enter.
+Après avoir reçu la clairance de pénétrer dans la CTR       After receiving the clearance to enter the CTR : follow
+: suivre la dernière clairance, ne pas interférer avec la   the last clearance, do not interfere with RWY
+piste 02/20, se conformer aux signaux optiques.             02/20, follow optical instructions.
+Tenter d'appeler le chef de Tour : 04 95 20 11 95           Try to call TWR Chief : 04 95 20 11 95 (emergency
+(numéro d'urgence uniquement).                              number only).
+DEPART                                                      DEPARTURE
+- Avant TKOF : annuler le départ.                           - Prior TKOF : cancel departure.
+Retourner au PRKG.                                          Return to PRKG.
+- Après TKOF : faire demi-tour.                             - After TKOF : turn and go back.
+Rejoindre la vent-arrière de la piste en service, ne pas    Join downwind of RWY in use, do not interfere with RWY
+interférer avec la piste 02/20, se conformer aux signaux    02/20, follow optical instructions.
+optiques.
+
+
+
+
+AMDT 09/22                                                               © Service de l'Information Aéronautique, France
+  AIP FRANCE                                                                                    AD 2 LFKJ TXT 06
+                                                                                                     22 JAN 2026
+                                     AJACCIO NAPOLEON BONAPARTE
+                                         Informations diverses / Miscellaneous
+                         Horaires sauf indication contraire / Timetables unless otherwise specified
+                               UTC HIV ; HOR ETE : -1HR / UTC WIN ; SUM SKED : -1HR
+
+  1 - Situation / Location : 5 km E Ajaccio (2A Corse du Sud).
+← 2 - ATS : H 24 - AD AJACCIO NAPOLEON BONAPARTE
+             BP 70979 - 20700 Ajaccio CEDEX 9
+             TEL : 04 95 23 59 70
+             Chef CA / ATC manager : TEL : 04 95 23 59 73 / 06 86 87 85 22
+  3 - VFR de nuit / Night VFR : Agréé / Approved .

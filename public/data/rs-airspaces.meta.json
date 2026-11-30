@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-11-30T10:46:13.999Z",
+  "source": "SMATSA Serbia and Montenegro eAIP 26-Nov-2026-A/2026-11-26-AIRAC",
+  "sourceSha256": "3c81e155242fa18b56fc4b99e2be23ffef66df1b7c38147718fc7d359610f853",
+  "effective": "2026-11-26T00:00:00.000Z",
+  "cycleLag": 0,
+  "confirmed": true,
+  "resolvedBy": "path templates, confirmed by the publisher pointer",
+  "lang": "en-GB",
+  "airspaceCount": 255,
+  "sectionCounts": {
+    "AD 2.17": 9,
+    "ENR 2.1": 10,
+    "ENR 2.2": 30,
+    "ENR 5.1": 28,
+    "ENR 5.2": 154,
+    "ENR 5.5": 24
+  },
+  "tables": 9,
+  "limitsSwapped": 0,
+  "classStacks": 0,
+  "withRadio": 17,
+  "pointCircles": 0,
+  "pointOnly": 0,
+  "firRings": 0,
+  "borderStitched": 28,
+  "borderChords": 0,
+  "arcsUnread": 1,
+  "unreadArcs": [
+    "a circle 0° - 225° (in clockwise direction) with a radius of 1500 M centered at 434150N 0194137E"
+  ],
+  "adZones": 9,
+  "adRepublished": 0,
+  "adInferredCtr": 0,
+  "refsResolved": 0,
+  "bufferColumns": 1,
+  "skippedTypes": {
+    "AREA REPRESENTED BY": 1,
+    "NO GEOMETRY": 5,
+    "NO NAME": 6
+  },
+  "counts": {
+    "ACTIVITY": 24,
+    "ATZ": 23,
+    "CTA": 1,
+    "CTR": 7,
+    "D": 26,
+    "R": 3,
+    "RMZ": 9,
+    "TMA": 9,
+    "TRA": 145,
+    "TSA": 8
+  },
+  "bbox": [
+    17.615,
+    41.133,
+    23,
+    46.184
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-11-30T10:44:06.586Z",
+  "source": "ROMATSA AIP Romania 2026-12-24 AD 2, AD 3",
+  "sourceSha256": "74b5824e72a8e295dbd11f83f41e1a7d05e0b857ae328bf6f45b945a9a5f339d",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "aerodromeCount": 39,
+  "heliportCount": 4,
+  "skippedNotes": 0,
+  "counts": {
+    "email": 52,
+    "fax": 35,
+    "operator": 39,
+    "phone": 71,
+    "remark": 8,
+    "web": 17
+  }
+}

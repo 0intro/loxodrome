@@ -1,0 +1,110 @@
+name: Radar feed canary
+
+# Asks the relay for each radar product's index, as the app does, every
+# hour, and for one tile of the newest frame every sixth hour and on a run
+# by hand. It fails when a product lists no frame in the three hours the app
+# lists, when the newest frame the app keeps is past the age at which the
+# app withdraws its echoes, when the relay cannot serve that frame, or when
+# an answer does not read. The relay answers a source that stopped
+# publishing with an empty or stale list, which pilots see as the radar
+# unavailable and the relay's log records, and this job mails it. A failed
+# scheduled run is mailed to the account that last changed the schedule.
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check each product's newest frame
+        env:
+          PROXY: https://proxy.loxodrome.fr
+          # The app's own origin, which the relay's allow-list admits.
+          ORIGIN: https://loxodrome.fr
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          # Each product's expiry in minutes, the age at which the app
+          # withdraws its echoes: OPERA_PRODUCT_INFO in
+          # src/lib/weather/opera.ts, held to these by
+          # tests/radarCanary.spec.ts.
+          expiries='DBZH:30 RATE:47'
+          # A frame costs the relay a whole object from the bucket on a cold
+          # edge, and the runners sit far from the pilots' edges: a tile
+          # every sixth hour.
+          frames=0
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ $((10#$(date -u +%H) % 6)) -eq 0 ]; then
+            frames=1
+          fi
+          retry=(--retry 2 --retry-delay 20)
+          fail=0
+          ok=0
+          for spec in $expiries; do
+            p=${spec%%:*}
+            expired=${spec##*:}
+            if ! code=$(curl -sS -m 30 "${retry[@]}" -D head.txt -o index.json -w '%{http_code}' -H "Origin: $ORIGIN" "$PROXY/opera/frames?product=$p&hours=3"); then
+              echo "::error::$p index: the request failed"
+              fail=1
+              continue
+            fi
+            if [ "$code" != 200 ]; then
+              echo "::error::$p index: the relay answered $code"
+              fail=1
+              continue
+            fi
+            # The newest frame the app keeps: it drops one published more
+            # than a minute before its nominal time (parseFramesIndex).
+            if ! t=$(jq -r '[.frames[] | select(.publishedAt == null or ((.publishedAt | sub("\\.[0-9]+Z$"; "Z") | fromdateiso8601) >= (.t | strptime("%Y%m%dT%H%M") | mktime) - 60))] | last | .t // empty' index.json); then
+              echo "::error::$p index: the answer is not the relay's JSON"
+              fail=1
+              continue
+            fi
+            if [ -z "$t" ]; then
+              echo "::error::$p index: no frame listed in the last 3 hours"
+              fail=1
+              continue
+            fi
+            served=$(sed -n 's/^x-opera-now: *//Ip' head.txt | tr -d '\r' | tail -n 1)
+            if ! [[ $t =~ ^[0-9]{8}T[0-9]{4}$ ]] ||
+              ! [[ $served =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+Z$ ]] ||
+              ! served_s=$(date -u -d "$served" +%s) ||
+              ! slot_s=$(date -u -d "${t:0:8} ${t:9:2}:${t:11:2}" +%s); then
+              echo "::error::$p index: unreadable slot '$t' or x-opera-now '$served'"
+              fail=1
+              continue
+            fi
+            age=$(( (served_s - slot_s) / 60 ))
+            if [ "$age" -lt -1 ] || [ "$age" -ge "$expired" ]; then
+              echo "::error::$p index: the newest frame, $t, is $age min old, the app's expiry being $expired min"
+              fail=1
+              continue
+            fi
+            line="$p: newest frame $t, $age min old"
+            if [ "$frames" = 1 ]; then
+              if ! got=$(curl -sS -m 60 "${retry[@]}" -D frame-head.txt -o frame.bin -w '%{http_code} %{size_download}' -H "Origin: $ORIGIN" "$PROXY/opera/$t/$p.tiff?tiles=0"); then
+                echo "::error::$p frame $t: the request failed"
+                fail=1
+                continue
+              fi
+              read -r code size <<< "$got"
+              tiles=$(sed -n 's/^x-opera-tiles: *//Ip' frame-head.txt | tr -d '\r' | tail -n 1)
+              via=$(sed -n 's/^x-opera-read: *//Ip' frame-head.txt | tr -d '\r' | tail -n 1)
+              if [ "$code" != 200 ] || [ "$tiles" != 0 ] || [ "$size" -le 8192 ]; then
+                echo "::error::$p frame $t: the relay answered $code with tiles '$tiles' in $size bytes"
+                fail=1
+                continue
+              fi
+              line="$line, tile 0 served in $size bytes ($via)"
+            fi
+            echo "$line"
+            ok=$((ok + 1))
+          done
+          # Green only when every product was read and passed.
+          [ "$fail" -eq 0 ] && [ "$ok" -eq "$(wc -w <<< "$expiries")" ]

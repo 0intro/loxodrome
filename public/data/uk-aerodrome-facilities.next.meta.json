@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-11-30T10:43:56.034Z",
+  "source": "EG_AIP_DS_FULL_20261224.xml",
+  "sourceSha256": "098eb8a97bb7f8627657b73669078c42265474edd7afdb20a136e24b4870c465",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "aerodromeCount": 121,
+  "heliportCount": 5,
+  "skippedNotes": 0,
+  "counts": {
+    "altimeterCheck": 53,
+    "certification": 115,
+    "email": 88,
+    "fax": 64,
+    "landingIndicator": 5,
+    "operator": 121,
+    "phone": 256,
+    "powerSupply": 64,
+    "remark": 39,
+    "tlofType": 5,
+    "web": 157,
+    "windIndicator": 96
+  }
+}

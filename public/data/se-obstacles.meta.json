@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-11-30T10:44:13.734Z",
+  "source": "LFV Digital AIM WFS",
+  "sourceSha256": "ebda9eca70b12d605c06d52c52339aba0ee00bd7bc53d86248ae25d7ef95cad6",
+  "effective": "2026-11-26T00:00:00.000Z",
+  "obstacleCount": 5841,
+  "litCount": 5743,
+  "skippedNonBaseline": 0,
+  "multiPartObstacles": 0,
+  "skippedTooShort": 0,
+  "unknownTypes": [
+    "Mine hoist"
+  ],
+  "counts": {
+    "bridge": 3,
+    "building": 17,
+    "chimney": 81,
+    "crane": 9,
+    "mast": 330,
+    "other": 1,
+    "pylon": 6,
+    "silo": 2,
+    "tower": 27,
+    "windturbine": 5365
+  },
+  "bbox": [
+    11.185,
+    54.919,
+    23.73,
+    68.405
+  ],
+  "noPosition": 0
+}

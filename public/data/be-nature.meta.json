@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-11-30T11:02:10.725Z",
+  "source": "skeyes eAIP 2026-11-26",
+  "sourceSha256": "5ec8d20b7e09d007887c27f7525d225dc9c3abd28601ae20a3a6e4bcb3120e32",
+  "effective": "2026-11-26T00:00:00.000Z",
+  "zoneCount": 18,
+  "counts": {
+    "BIRD": 18
+  },
+  "bbox": [
+    2.499,
+    49.499,
+    6.5,
+    51.5
+  ]
+}

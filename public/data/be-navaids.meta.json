@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-11-30T11:02:10.432Z",
+  "source": "skeyes eAIP 2026-11-26",
+  "sourceSha256": "5ec8d20b7e09d007887c27f7525d225dc9c3abd28601ae20a3a6e4bcb3120e32",
+  "effective": "2026-11-26T00:00:00.000Z",
+  "navaidCount": 325,
+  "skippedNonBaseline": 0,
+  "unresolvedXlinks": 0,
+  "counts": {
+    "DME": 1,
+    "TACAN": 5,
+    "VOR": 1,
+    "VOR-DME": 14,
+    "VORTAC": 1,
+    "WAYPOINT": 303
+  },
+  "bbox": [
+    2,
+    48.658,
+    6.57,
+    51.549
+  ]
+}

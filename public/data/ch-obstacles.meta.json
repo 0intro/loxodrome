@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-11-30T10:49:09.466Z",
+  "source": "Swiss_Obstacle_2026-11-30_004249.aixm.xml",
+  "sourceSha256": "3c4d051cae6d0ab6377d12579cecc3718903867caea4479ccd0bafd2253bb2d0",
+  "effective": "2026-11-30T00:00:00.000Z",
+  "obstacleCount": 116528,
+  "litCount": 1276,
+  "skippedNonBaseline": 0,
+  "multiPartObstacles": 9393,
+  "skippedTooShort": 0,
+  "unknownTypes": [],
+  "counts": {
+    "bridge": 96,
+    "building": 971,
+    "chimney": 146,
+    "crane": 605,
+    "other": 1717,
+    "pylon": 112922,
+    "windturbine": 71
+  },
+  "bbox": [
+    5.984,
+    45.828,
+    10.485,
+    47.794
+  ]
+}

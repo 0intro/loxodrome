@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-11-30T10:45:09.129Z",
+  "effective": "2026-11-26",
+  "source": {
+    "site": "https://www.sia.aviation-civile.gouv.fr",
+    "menu": "https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_26_NOV_2026/FRANCE/AIRAC-2026-11-26/html/eAIP/FR-menu-fr-FR.html",
+    "vacIndex": "https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_26_NOV_2026/Atlas-VAC/Javascript/AeroArraysVac.js",
+    "vacHIndex": "https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_26_NOV_2026/Atlas-VAC/Javascript/AeroArraysVach.js"
+  },
+  "aerodromes": 134,
+  "charts": 3111,
+  "vacAerodromes": 419,
+  "vacHeliports": 239,
+  "byFamily": {
+    "ADC": 138,
+    "AMG": 14,
+    "AMSR": 9,
+    "AOC": 85,
+    "APDC": 98,
+    "ARC": 20,
+    "ATS": 1,
+    "COM": 24,
+    "DATA": 1112,
+    "DEP": 1,
+    "ENV": 8,
+    "GMC": 67,
+    "IAC": 654,
+    "ITI": 4,
+    "MIA": 56,
+    "MVA": 16,
+    "PATC": 31,
+    "SID": 585,
+    "STAR": 176,
+    "TEXT": 12
+  },
+  "pagesFetched": 143,
+  "emptyPages": 9,
+  "parserVersion": 2
+}

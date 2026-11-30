@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-11-30T10:47:23.819Z",
+  "source": {
+    "site": "https://aip.enaire.es/AIP/Suplementos-es.html",
+    "listingShas": {
+      "en": "0f2f001bb83f02ea5aae347edbf675322edffb4b7634acc231c57444f9ec3867",
+      "es": "8f49b11acddb465b245c552d8a99f5017044b14cf4597ceb3e64c4feb66b6471"
+    }
+  },
+  "total": 207,
+  "active": 203,
+  "upcoming": 4,
+  "withGeometry": 85,
+  "withVertical": 85,
+  "withEnglish": 207,
+  "polygon": 2,
+  "circle": 83,
+  "mixed": 0,
+  "none": 122,
+  "pdfFallbacks": 2,
+  "pdftotextMissing": 0,
+  "docsMissing": 0,
+  "estimatedEnd": 206,
+  "byRegion": {
+    "es": 207
+  },
+  "warnings": {
+    "exclusion-not-modeled": 4,
+    "obstacle-row-without-position": 60,
+    "pdf-fallback": 2
+  },
+  "parserVersion": 6
+}

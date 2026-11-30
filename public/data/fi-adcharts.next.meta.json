@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-11-30T10:47:48.604Z",
+  "source": "Fintraffic ANS Finland eAIP 007-2026_2026_12_24",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "edition": "007-2026_2026_12_24",
+  "base": "https://www.ais.fi/eaip/007-2026_2026_12_24/",
+  "cycleLag": 0,
+  "confirmed": false,
+  "lang": "en-GB",
+  "aerodromes": 80,
+  "heliports": 16,
+  "withCharts": 35,
+  "withVac": 26,
+  "charts": 436,
+  "byFamily": {
+    "ADC": 27,
+    "AOC": 26,
+    "APDC": 2,
+    "ARC": 1,
+    "ATCSMAC": 17,
+    "DATA": 56,
+    "DEP": 26,
+    "GMC": 6,
+    "IAC": 148,
+    "PATC": 5,
+    "SID": 45,
+    "STAR": 50,
+    "VAC": 27
+  },
+  "linkCheck": "6/6"
+}

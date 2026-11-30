@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-11-30T10:48:49.321Z",
+  "source": "https://aviationweather.gov/api/data/stationinfo",
+  "stationCount": 7746,
+  "tafCount": 3644,
+  "countryCount": 236,
+  "requests": 312
+}

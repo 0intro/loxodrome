@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-11-30T11:26:36.389Z",
+  "source": "open flightmaps OFMX LI",
+  "sourceSha256": "04fd4a09d6525ac8e87e877f4601a2b72e7911c599f78dd25854398a37af74dd",
+  "effective": "2026-11-23T00:00:00.000Z",
+  "navaidCount": 596,
+  "skippedNonBaseline": 0,
+  "unresolvedXlinks": 0,
+  "counts": {
+    "DME": 1,
+    "NDB": 15,
+    "TACAN": 1,
+    "VFR_REPORTING_POINT": 519,
+    "VOR-DME": 53,
+    "VORTAC": 7
+  },
+  "bbox": [
+    7.071,
+    35.5,
+    18.447,
+    46.643
+  ],
+  "skippedFarFromAerodrome": 1
+}

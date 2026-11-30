@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-11-30T10:44:02.832Z",
+  "source": "AIXM4.5_all_FR_OM_2026-12-24.xml",
+  "sourceSha256": "4c035f3bb589bd453bcea62b6a0411af8f67b0ada4ad1f3db195f76dba290c2b",
+  "effective": "2026-12-24T00:00:00.000+01:00",
+  "obstacleCount": 13844,
+  "litCount": 12341,
+  "groupCount": 32,
+  "skippedNoGeo": 0,
+  "repeatedMids": 1,
+  "unknownTypes": [],
+  "counts": {
+    "antenna": 21,
+    "bridge": 9,
+    "building": 99,
+    "cable": 22,
+    "chimney": 102,
+    "church": 7,
+    "crane": 9,
+    "derrick": 2,
+    "flarestack": 12,
+    "lattice": 5,
+    "lighthouse": 16,
+    "mast": 660,
+    "mine": 9,
+    "other": 64,
+    "portal": 2,
+    "powerplant": 9,
+    "pylon": 1343,
+    "silo": 46,
+    "tower": 189,
+    "watertower": 382,
+    "windturbine": 10836
+  },
+  "bbox": [
+    -151.831,
+    -22.358,
+    167.893,
+    51.054
+  ],
+  "bboxes": [
+    [
+      -151.831,
+      -21.484,
+      -135.638,
+      -14.165
+    ],
+    [
+      -63.051,
+      14.514,
+      -60.912,
+      18.077
+    ],
+    [
+      -56.183,
+      46.784,
+      -56.182,
+      46.785
+    ],
+    [
+      -54.34,
+      3.642,
+      -51.673,
+      5.672
+    ],
+    [
+      -5.129,
+      41.768,
+      9.486,
+      51.054
+    ],
+    [
+      45.272,
+      -12.803,
+      45.28,
+      -12.79
+    ],
+    [
+      55.267,
+      -21.328,
+      55.812,
+      -20.884
+    ],
+    [
+      164.215,
+      -22.358,
+      167.893,
+      -20.461
+    ]
+  ]
+}

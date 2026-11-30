@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-11-30T11:02:10.854Z",
+  "source": {
+    "site": "https://ops.skeyes.be/html/belgocontrol_static/eaip/eAIP_Main/html/eSUP/",
+    "listingSha": "5d554064c050520c0e52ba09894a519208bdf50fa6f0cc40f7bf95b58c28b5fe"
+  },
+  "total": 85,
+  "withGeometry": 51,
+  "polygon": 1,
+  "circle": 50,
+  "mixed": 0,
+  "none": 34,
+  "byRegion": {
+    "be": 85
+  },
+  "parserVersion": 2
+}
