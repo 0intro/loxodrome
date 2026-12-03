@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-30T10:49:38.802Z",
-  "placeCount": 106130,
+  "generatedAt": "2026-12-03T01:14:41.211Z",
+  "placeCount": 106136,
   "sources": {
     "ign": {
       "name": "IGN ADMIN EXPRESS COG",
       "url": "https://data.geopf.fr/wfs/ows",
       "licence": "Licence Ouverte 2.0",
       "licenceUrl": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
-      "sha256": "30f198cc48bd5f687816d010dc75dd7fcaec1372d6ed306dd4f0ceba9d0fba5f"
+      "sha256": "1b3c6fd28467c17ad8fb63240dc44d78577cb88a6da3c392849bc513ec1e1cb6"
     },
     "geonames": {
       "name": "GeoNames",
       "url": "https://www.geonames.org/",
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "sha256": "0b1bf8737c6ebca572a9646815315b211eed1c87cff34d7246fd9478235c417a",
-      "date": "2026-11-30"
+      "sha256": "7c7ebd11e95ba991ff184c1e80ccf91abb0e45e6d3a95ddf17fe2e046e21b69d",
+      "date": "2026-12-02"
     }
   },
   "countries": {
@@ -112,10 +112,10 @@
       "rows": 1,
       "minPop": 0,
       "bbox": [
-        -62.85,
-        17.896,
-        -62.85,
-        17.896
+        -62.851,
+        17.895,
+        -62.851,
+        17.895
       ]
     },
     "ch": {
@@ -186,7 +186,7 @@
     },
     "es": {
       "source": "geonames",
-      "rows": 6929,
+      "rows": 6930,
       "minPop": 1000,
       "bbox": [
         -18.004,
@@ -255,7 +255,7 @@
     },
     "ge": {
       "source": "geonames",
-      "rows": 176,
+      "rows": 181,
       "minPop": 1000,
       "bbox": [
         40.044,
@@ -797,7 +797,7 @@
       "noPosition": 6
     },
     "geonames": {
-      "belowFloor": 22168,
+      "belowFloor": 22169,
       "duplicate": 13,
       "historical": 15,
       "noPosition": 0,
