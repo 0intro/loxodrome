@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-04T04:59:11.350Z",
+  "effective": "2026-12-24",
+  "source": "https://aeronav.faa.gov/d-tpp/2613/xml_data/d-TPP_Metafile.xml",
+  "cycle": "2613",
+  "base": "https://aeronav.faa.gov/d-tpp/2613/",
+  "airports": 3195,
+  "charts": 24012,
+  "byFamily": {
+    "ADC": 932,
+    "IAC": 11035,
+    "MISC": 5764,
+    "SID": 3241,
+    "STAR": 3040
+  }
+}
