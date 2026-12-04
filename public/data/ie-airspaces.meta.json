@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T10:46:03.947Z",
+  "generatedAt": "2026-12-04T06:52:51.197Z",
   "source": "AirNav Ireland eAIP AIRAC/2026-11-26-AIRAC",
-  "sourceSha256": "743ee0b67f7ece1b59adb96f7a34ddc66fafb962802400f90b952325e1a23095",
+  "sourceSha256": "27ce4ae01243d1510ef0cde13d034e39e13c269394026985165d6dadc5e5fe8f",
   "effective": "2026-11-26T00:00:00.000Z",
   "cycleLag": 0,
   "confirmed": true,
