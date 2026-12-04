@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-04T06:44:45.465Z",
+  "source": "ED_Airspace_StrokedBorders_2026-11-26_2026-12-24_revision.xml+ED_AirportHeliport_2026-11-26_2026-12-24_revision.xml+ED_Runway_2026-11-26_2026-12-24_revision.xml (+4 more)",
+  "sourceSha256": "df1d06564fc4ff94ce64c95841df68d437a5a467d91a953d1b1ceea080161881",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "navaidCount": 5369,
+  "skippedNonBaseline": 0,
+  "unresolvedXlinks": 322,
+  "counts": {
+    "DME": 127,
+    "ILS": 29,
+    "ILS-DME": 51,
+    "LOC": 80,
+    "MKR": 42,
+    "NDB": 21,
+    "TACAN": 2,
+    "VFR_REPORTING_POINT": 3715,
+    "VOR": 42,
+    "VOR-DME": 37,
+    "VORTAC": 1,
+    "WAYPOINT": 1222
+  },
+  "bbox": [
+    5.815,
+    47.324,
+    14.951,
+    55.065
+  ]
+}

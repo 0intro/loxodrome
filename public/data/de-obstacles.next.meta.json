@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-04T06:44:45.192Z",
+  "source": "ED_Airspace_StrokedBorders_2026-11-26_2026-12-24_revision.xml+ED_AirportHeliport_2026-11-26_2026-12-24_revision.xml+ED_Runway_2026-11-26_2026-12-24_revision.xml (+4 more)",
+  "sourceSha256": "df1d06564fc4ff94ce64c95841df68d437a5a467d91a953d1b1ceea080161881",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "obstacleCount": 26343,
+  "litCount": 25736,
+  "skippedNonBaseline": 0,
+  "multiPartObstacles": 4410,
+  "skippedTooShort": 0,
+  "unknownTypes": [
+    "OTHER:CABLE_ABOVE_VALLEY_BOTTOM",
+    "OTHER:DUMP"
+  ],
+  "counts": {
+    "antenna": 243,
+    "bridge": 5,
+    "building": 250,
+    "cable": 367,
+    "chimney": 307,
+    "crane": 45,
+    "other": 74,
+    "pylon": 39,
+    "silo": 2,
+    "tower": 234,
+    "windturbine": 24777
+  },
+  "bbox": [
+    5.744,
+    47.404,
+    15.008,
+    55.295
+  ]
+}
