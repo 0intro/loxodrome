@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T10:44:28.999Z",
-  "source": "FAA AIS US_Airport + Runways + NASR 2026-10-29 ATC_ATIS, AWOS, APT_RMK",
+  "generatedAt": "2026-12-10T19:17:00.104Z",
+  "source": "FAA AIS US_Airport + Runways + NASR 2026-11-26 ATC_ATIS, AWOS, APT_RMK",
   "sourceSha256": "e302f34d08859b1e8d34fa78d95996bfa43ed632b8a81be38d538b6b077983f3",
-  "effective": "2026-10-29T00:00:00.000Z",
+  "effective": "2026-11-26T00:00:00.000Z",
   "ahpCount": 19352,
   "runwayCount": 23069,
   "militaryCount": 315,
@@ -72,11 +72,11 @@
     ]
   ],
   "phones": {
-    "aerodromes": 16321,
+    "aerodromes": 16320,
     "entries": 21967,
     "units": {
-      "ACS": 10873,
-      "APP": 8341,
+      "ACS": 10847,
+      "APP": 8367,
       "ATIS": 156,
       "ATS": 3,
       "FIS": 1,
