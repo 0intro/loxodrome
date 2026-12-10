@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-10T19:17:52.541Z",
+  "source": "FAA AIS NAVAIDSystem + NASR NAV_BASE + NavaidComponent + DesignatedPoints",
+  "sourceSha256": "c47748d3958a28da6177556d432d238f6ba32f49c461517941f3b6326ff5427c",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "navaidCount": 17018,
+  "radioCount": 1354,
+  "pointCount": 15664,
+  "skippedNoGeo": 0,
+  "skippedCnf": 103,
+  "skippedNavaidFixes": 1361,
+  "skippedForeignCopies": 98,
+  "suffixedIds": 10,
+  "nasrSource": "NASR 2026-12-24 NAV_BASE.csv",
+  "nasrMatched": 1319,
+  "skippedClosed": 7,
+  "channelMismatches": 3,
+  "noFrequency": 0,
+  "unknownTypes": [],
+  "counts": {
+    "DME": 159,
+    "NDB": 238,
+    "TACAN": 154,
+    "VFR_REPORTING_POINT": 7291,
+    "VOR": 27,
+    "VOR-DME": 400,
+    "VORTAC": 376,
+    "WAYPOINT": 8373
+  },
+  "bbox": [
+    -179.847,
+    -21.381,
+    180,
+    71.274
+  ],
+  "bboxes": [
+    [
+      -179.847,
+      -12.487,
+      -58.583,
+      71.274
+    ],
+    [
+      122.329,
+      -21.381,
+      180,
+      30.001
+    ],
+    [
+      151.281,
+      44.857,
+      180,
+      60.96
+    ]
+  ]
+}
