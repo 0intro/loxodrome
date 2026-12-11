@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-11T01:56:34.783Z",
+  "source": "LGS Latvia eAIP eAIPfiles/2027_001_21-JAN-2027/data/2027-01-21",
+  "effective": "2027-01-21T00:00:00.000Z",
+  "edition": "eAIPfiles/2027_001_21-JAN-2027/data/2027-01-21",
+  "base": "https://ais.lgs.lv/eAIPfiles/2027_001_21-JAN-2027/data/2027-01-21/",
+  "cycleLag": 0,
+  "confirmed": false,
+  "lang": "en-GB",
+  "aerodromes": 9,
+  "heliports": 3,
+  "withCharts": 12,
+  "withVac": 12,
+  "charts": 76,
+  "byFamily": {
+    "ADC": 12,
+    "AOC": 2,
+    "ATCSMAC": 1,
+    "GMC": 2,
+    "IAC": 24,
+    "MISC": 5,
+    "PATC": 1,
+    "SID": 9,
+    "STAR": 8,
+    "VAC": 12
+  },
+  "miscTitles": [
+    "Arrival and Departure Route Chart - non-ICAO",
+    "1955 EVGA 2 24 2 20270121",
+    "1945 EVRA 2 24 2 S 20270121",
+    "1929 EVRA 2 24 2 N 20270121"
+  ],
+  "linkCheck": "6/6"
+}

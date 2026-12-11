@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T06:54:29.524Z",
-  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_24DEC2026",
+  "generatedAt": "2026-12-11T01:55:31.425Z",
+  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_24DEC2026_amdt",
   "effective": "2026-12-24T00:00:00.000Z",
-  "edition": "AIP_SR_EFF_24DEC2026",
-  "base": "https://aim.lps.sk/web/eAIP_SR/AIP_SR_EFF_24DEC2026/",
+  "edition": "AIP_SR_EFF_24DEC2026_amdt",
+  "base": "https://aim.lps.sk/web/eAIP_SR/AIP_SR_EFF_24DEC2026_amdt/",
   "cycleLag": 0,
   "confirmed": false,
   "lang": "en-SK",

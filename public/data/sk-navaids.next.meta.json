@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-04T06:54:30.629Z",
-  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_24DEC2026 ENR 4.1 ENR 4.4",
+  "generatedAt": "2026-12-11T01:55:32.326Z",
+  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_24DEC2026_amdt ENR 4.1 ENR 4.4",
   "effective": "2026-12-24T00:00:00.000Z",
   "cycleLag": 0,
   "confirmed": false,
   "lang": "en-SK",
-  "navaidCount": 128,
+  "navaidCount": 134,
   "counts": {
     "DME": 7,
     "NDB": 3,
     "VOR-DME": 5,
-    "WAYPOINT": 113
+    "WAYPOINT": 119
   },
   "tables": 2,
   "skippedNoPosition": 0,
