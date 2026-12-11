@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T06:47:39.911Z",
-  "source": "Swiss_Obstacle_2026-12-04_004304.aixm.xml",
-  "sourceSha256": "dc96b20c620dd8f5bedc3fefd6e1d56f92d9d4cac06c90111c0bc49dd2c07b05",
-  "effective": "2026-12-04T00:00:00.000Z",
-  "obstacleCount": 116475,
-  "litCount": 1273,
+  "generatedAt": "2026-12-11T00:31:14.666Z",
+  "source": "Swiss_Obstacle_2026-12-10_004257.aixm.xml",
+  "sourceSha256": "621f8d6f187a2dba60998c2bed046714eb58f3a37cf7dded68049f293b53f881",
+  "effective": "2026-12-10T00:00:00.000Z",
+  "obstacleCount": 116477,
+  "litCount": 1269,
   "skippedNonBaseline": 0,
-  "multiPartObstacles": 9358,
+  "multiPartObstacles": 9359,
   "skippedTooShort": 0,
   "unknownTypes": [],
   "counts": {
@@ -15,7 +15,7 @@
     "chimney": 146,
     "crane": 599,
     "other": 1717,
-    "pylon": 112874,
+    "pylon": 112876,
     "windturbine": 71
   },
   "bbox": [
