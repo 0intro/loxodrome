@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-11-30T10:44:09.908Z",
+  "generatedAt": "2026-12-17T13:33:31.881Z",
   "source": "Austro Control eAIP https://eaip.austrocontrol.at/lo/261224",
   "effective": "2026-12-24T00:00:00.000Z",
+  "validUntil": "2026-12-24",
   "edition": "261224",
   "base": "https://eaip.austrocontrol.at/lo/261224/",
   "aerodromes": 55,
