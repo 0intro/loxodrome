@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-17T11:09:07.563Z",
+  "source": "EG_OBS_DS_AREA1_FULL_20261224.xml",
+  "sourceSha256": "698b149d34569e071e44f30c37cda79bd45d3b1099caa72d98fdb4a81d32208e",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "obstacleCount": 10628,
+  "litCount": 1967,
+  "skippedNonBaseline": 0,
+  "multiPartObstacles": 0,
+  "skippedTooShort": 0,
+  "unknownTypes": [],
+  "counts": {
+    "bridge": 21,
+    "building": 225,
+    "cable": 87,
+    "chimney": 92,
+    "crane": 488,
+    "derrick": 103,
+    "other": 6,
+    "powerplant": 6,
+    "tower": 332,
+    "windturbine": 9268
+  },
+  "bbox": [
+    -7.901,
+    49.251,
+    5.032,
+    61.62
+  ]
+}
