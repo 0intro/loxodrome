@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T11:02:10.725Z",
-  "source": "skeyes eAIP 2026-11-26",
-  "sourceSha256": "5ec8d20b7e09d007887c27f7525d225dc9c3abd28601ae20a3a6e4bcb3120e32",
-  "effective": "2026-11-26T00:00:00.000Z",
+  "generatedAt": "2026-12-24T13:31:47.672Z",
+  "source": "skeyes eAIP 2026-12-24",
+  "sourceSha256": "50e04084b076b465bbaa322e2888c07137dd70c6d6262f5bb5b1b791fd3694f0",
+  "effective": "2026-12-24T00:00:00.000Z",
   "zoneCount": 18,
   "counts": {
     "BIRD": 18
