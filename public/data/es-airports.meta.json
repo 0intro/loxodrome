@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-10T22:23:25.994Z",
+  "generatedAt": "2026-12-24T13:53:53.186Z",
   "source": "LE_Amdt_2026_408_AIP_DS_FULL_LECO.xml+LE_Amdt_2026_409_AIP_DS_FULL_LETL.xml+LE_Amdt_2026_411_AIP_DS_FULL_LEGR.xml (+57 more)",
-  "sourceSha256": "67fa9e882c914d27296bdfd1f46f350460d72a4f19cb017a2b527607adbc6042",
+  "sourceSha256": "8bdb5266e567b005b981055a0a7ceee8764d78e6a3d22c92e0ea9435fbf2a0e4",
   "effective": "",
-  "ahpCount": 375,
+  "ahpCount": 377,
   "runwayCount": 84,
   "militaryCount": 20,
   "radioCount": 0,
   "transitionAltCount": 57,
   "counts": {
-    "heliport": 203,
+    "heliport": 204,
     "large_airport": 32,
     "medium_airport": 21,
-    "small_airport": 119
+    "small_airport": 120
   },
   "bbox": [
     -17.996,

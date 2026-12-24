@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-10T22:23:43.467Z",
+  "generatedAt": "2026-12-24T13:54:03.052Z",
   "source": "LE_Amdt_2015_258_AIP_DS_FULL_Obstacles_LELC.xml+LE_Amdt_2019_314_AIP_DS_FULL_Obstacles_GECE.xml+LE_Amdt_2024_386_AIP_DS_FULL_Obstacles_LEVD.xml (+48 more)",
-  "sourceSha256": "a2918b6723de5ff93efa92c69e046ea89eb3ddaaa8fe2ab2087ec3ccd2d7e39f",
+  "sourceSha256": "e90c8cb762a5f9564d62ddbf79eca4293587a9036f1c08c686ed20ae805140f4",
   "effective": "",
-  "obstacleCount": 21361,
-  "litCount": 6502,
+  "obstacleCount": 21377,
+  "litCount": 6488,
   "skippedNonBaseline": 0,
   "multiPartObstacles": 0,
   "skippedTooShort": 164628,
-  "repeatedRows": 214,
+  "repeatedRows": 199,
   "unknownTypes": [],
   "counts": {
     "antenna": 2058,
     "bridge": 20,
     "building": 1783,
     "cable": 1552,
-    "chimney": 472,
-    "crane": 525,
+    "chimney": 471,
+    "crane": 527,
     "derrick": 1,
     "lighthouse": 3,
     "other": 3392,
@@ -25,7 +25,7 @@
     "silo": 34,
     "tower": 1009,
     "watertower": 1,
-    "windturbine": 10195
+    "windturbine": 10210
   },
   "bbox": [
     -17.923,

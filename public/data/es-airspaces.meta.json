@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T22:23:23.027Z",
-  "source": "LE_Amdt_A_2026_11_AIP_DS_FULL_Airspace.xml",
-  "sourceSha256": "8b1fef607959e941eabb6bd1f9ba65025ea4415a7c328a989c5d761bfe9cdb8d",
+  "generatedAt": "2026-12-24T13:53:51.480Z",
+  "source": "LE_Amdt_A_2026_12_AIP_DS_FULL_Airspace.xml",
+  "sourceSha256": "51c84f2f8a55322f44a077fb91000c48926b1ab0660f744992e019c095e5a1e6",
   "effective": "",
   "airspaceCount": 650,
   "skippedNoBoundary": 0,
@@ -17,7 +17,7 @@
   "limitsWithoutRef": 326,
   "counts": {
     "ATZ": 50,
-    "CTA": 17,
+    "CTA": 19,
     "CTR": 49,
     "D": 102,
     "FBZ": 13,
@@ -25,7 +25,7 @@
     "P": 15,
     "R": 54,
     "RMZ": 8,
-    "TMA": 296,
+    "TMA": 294,
     "TRA": 25,
     "TSA": 14,
     "UIR": 4

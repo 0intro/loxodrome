@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-10T22:25:11.995Z",
+  "generatedAt": "2026-12-24T13:55:31.895Z",
   "source": {
     "site": "https://aip.enaire.es/AIP/Suplementos-es.html",
     "listingShas": {
-      "en": "33e352f01afc77571d0e542e06c622df99d52ee16d93553925b30d7855604c4f",
-      "es": "79debff9d6529ffe9a43cb4d2de429ae7e0f268ba3e9fa5c894d95ca954cbcc6"
+      "en": "722b6da15f9a24406bc4fee62f6218737aaac9885e119b7190c5c675acdb771f",
+      "es": "9b377a1312dd4039728ff42d61b5cb00b07e01e8b7aa09c9728b72b30ae7e312"
     }
   },
-  "total": 225,
-  "active": 203,
-  "upcoming": 22,
-  "withGeometry": 86,
-  "withVertical": 86,
-  "withEnglish": 225,
+  "total": 209,
+  "active": 199,
+  "upcoming": 10,
+  "withGeometry": 84,
+  "withVertical": 84,
+  "withEnglish": 209,
   "polygon": 2,
-  "circle": 84,
+  "circle": 82,
   "mixed": 0,
-  "none": 139,
+  "none": 125,
   "pdfFallbacks": 2,
   "pdftotextMissing": 0,
   "docsMissing": 0,
-  "estimatedEnd": 224,
+  "estimatedEnd": 208,
   "byRegion": {
-    "es": 225
+    "es": 209
   },
   "warnings": {
-    "exclusion-not-modeled": 6,
-    "obstacle-row-without-position": 62,
+    "exclusion-not-modeled": 5,
+    "obstacle-row-without-position": 60,
     "obstacle-table-unread": 1,
     "pdf-fallback": 2
   },

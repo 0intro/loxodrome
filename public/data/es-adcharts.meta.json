@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T22:25:29.692Z",
-  "source": "ENAIRE AIP Spain viewer, AIRAC 11/26 and AMDT 413/26",
-  "effective": "2026-11-26T00:00:00.000Z",
-  "edition": "AIRAC 11/26 and AMDT 413/26",
+  "generatedAt": "2026-12-24T13:55:37.183Z",
+  "source": "ENAIRE AIP Spain viewer, AIRAC 12/26 and AMDT 414/26",
+  "effective": "2026-12-24T00:00:00.000Z",
+  "edition": "AIRAC 12/26 and AMDT 414/26",
   "base": "https://aip.enaire.es/AIP/",
   "aerodromes": 61,
   "heliports": 10,
