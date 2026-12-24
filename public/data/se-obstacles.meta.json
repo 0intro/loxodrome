@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T10:44:13.734Z",
+  "generatedAt": "2026-12-24T16:43:37.662Z",
   "source": "LFV Digital AIM WFS",
-  "sourceSha256": "ebda9eca70b12d605c06d52c52339aba0ee00bd7bc53d86248ae25d7ef95cad6",
-  "effective": "2026-11-26T00:00:00.000Z",
+  "sourceSha256": "f9af51263148b974805ee2a52ceab8a77520548b614403b388fc14f1ccc863a2",
+  "effective": "2026-12-24T00:00:00.000Z",
   "obstacleCount": 5841,
   "litCount": 5743,
   "skippedNonBaseline": 0,

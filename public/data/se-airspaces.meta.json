@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T10:44:09.511Z",
+  "generatedAt": "2026-12-24T16:43:35.238Z",
   "source": "LFV Digital AIM WFS",
-  "sourceSha256": "9dfe6a16ae41a003256324a32693512b0d9733523ee172a41c257ecb2344c242",
-  "effective": "2026-11-26T00:00:00.000Z",
+  "sourceSha256": "1211c6c4b848b7fbe3013652ab8319a02a3a8be41de9297eec24e7d80d06cd2d",
+  "effective": "2026-12-24T00:00:00.000Z",
   "airspaceCount": 406,
   "skippedNoBoundary": 0,
   "skippedNoProjection": 0,

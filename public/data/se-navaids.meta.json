@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T10:44:11.257Z",
+  "generatedAt": "2026-12-24T16:43:36.709Z",
   "source": "LFV Digital AIM WFS",
-  "sourceSha256": "b17ccb5570d4255766d5cc2c7cd89e88a0d1b97b013a93aaecfa47680c2fd99f",
-  "effective": "2026-11-26T00:00:00.000Z",
+  "sourceSha256": "4f30344ea1a55a40ffd5ebba083e661a4d6e6aff6f077ff3e9bdc8cbbf3c9476",
+  "effective": "2026-12-24T00:00:00.000Z",
   "navaidCount": 1917,
   "skippedNonBaseline": 0,
   "unresolvedXlinks": 0,
