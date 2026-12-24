@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T11:26:36.389Z",
+  "generatedAt": "2026-12-24T15:19:12.583Z",
   "source": "open flightmaps OFMX LI",
-  "sourceSha256": "04fd4a09d6525ac8e87e877f4601a2b72e7911c599f78dd25854398a37af74dd",
-  "effective": "2026-11-23T00:00:00.000Z",
+  "sourceSha256": "de54b8a130e2ac55ac8ceb2dfa0e06abb793643899a4af3a62ef9e53a502df70",
+  "effective": "2026-12-22T00:00:00.000Z",
   "navaidCount": 596,
   "skippedNonBaseline": 0,
   "unresolvedXlinks": 0,
