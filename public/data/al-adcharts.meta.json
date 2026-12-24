@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T15:16:04.203Z",
+  "generatedAt": "2026-12-24T15:49:52.582Z",
   "source": "ALBCONTROL Albania eAIP 26-NOV-2026-A/2026-11-26-AIRAC",
   "effective": "2026-11-26T00:00:00.000Z",
   "edition": "26-NOV-2026-A/2026-11-26-AIRAC",
   "base": "https://www.albcontrol.al/al/aip/26-NOV-2026-A/2026-11-26-AIRAC/",
-  "cycleLag": 0,
+  "cycleLag": 1,
   "confirmed": true,
   "resolvedBy": "path templates, confirmed by the publisher pointer",
   "lang": "en-GB",

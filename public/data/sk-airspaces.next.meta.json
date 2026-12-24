@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T15:17:27.779Z",
-  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_24DEC2026_amdt",
+  "generatedAt": "2026-12-24T15:52:03.272Z",
+  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_21JAN2027",
   "sourceSha256": "74dce0d7f3c70aec7aae8f8f68d88043b50ce879110bfab5ddfa260f3a963b14",
-  "effective": "2026-12-24T00:00:00.000Z",
+  "effective": "2027-01-21T00:00:00.000Z",
   "cycleLag": 0,
   "confirmed": false,
   "lang": "en-SK",

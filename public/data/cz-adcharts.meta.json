@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T15:15:40.804Z",
+  "generatedAt": "2026-12-24T15:49:23.477Z",
   "source": "ANS CR Czechia eAIP ",
-  "effective": "2026-11-26T00:00:00.000Z",
+  "effective": "2026-12-24T00:00:00.000Z",
   "edition": "",
   "base": "https://aim.rlp.cz/eaip/",
   "cycleLag": 0,
@@ -35,6 +35,6 @@
   ],
   "linkCheck": "6/6",
   "alsoRead": [
-    "ANS CR VFR Manual 10 DEC 2026 (1)"
+    "ANS CR VFR Manual 24 DEC 2026 (1)"
   ]
 }

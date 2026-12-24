@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:16:00.063Z",
+  "generatedAt": "2026-12-24T15:49:41.855Z",
   "source": "SMATSA Serbia and Montenegro eAIP 26-Nov-2026-A/2026-11-26-AIRAC",
   "sourceSha256": "fae82650b8ae9ce449ad03d5eb6075a7d891361a8dff12e7a3d5da7e3b4452e0",
   "effective": "2026-11-26T00:00:00.000Z",
@@ -30,7 +30,7 @@
     21.854,
     45.148
   ],
-  "cycleLag": 0,
+  "cycleLag": 1,
   "confirmed": true,
   "resolvedBy": "path templates, confirmed by the publisher pointer",
   "lang": "en-GB",

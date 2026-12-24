@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T15:16:54.205Z",
+  "generatedAt": "2026-12-24T15:50:50.844Z",
   "source": "Avinor Norway eAIP 2026-11-26-AIRAC",
   "effective": "2026-11-26T00:00:00.000Z",
   "edition": "2026-11-26-AIRAC",
   "base": "https://aim-prod.avinor.no/no/AIP/View/Index/156/2026-11-26-AIRAC/",
-  "cycleLag": 0,
+  "cycleLag": 1,
   "confirmed": true,
   "resolvedBy": "cycle index, confirmed by the cycle index",
   "lang": "en-GB",

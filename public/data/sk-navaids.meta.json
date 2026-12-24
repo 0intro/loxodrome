@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T15:15:44.461Z",
-  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_26NOV2026_amdt ENR 4.1 ENR 4.4",
-  "effective": "2026-11-26T00:00:00.000Z",
+  "generatedAt": "2026-12-24T15:49:27.629Z",
+  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_24DEC2026_amdt ENR 4.1 ENR 4.4",
+  "effective": "2026-12-24T00:00:00.000Z",
   "cycleLag": 0,
   "confirmed": true,
   "resolvedBy": "path templates, confirmed by the publisher pointer",
   "lang": "en-SK",
-  "navaidCount": 128,
+  "navaidCount": 134,
   "counts": {
     "DME": 7,
     "NDB": 3,
     "VOR-DME": 5,
-    "WAYPOINT": 113
+    "WAYPOINT": 119
   },
   "tables": 2,
   "skippedNoPosition": 0,

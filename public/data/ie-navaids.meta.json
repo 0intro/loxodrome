@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T15:15:50.632Z",
+  "generatedAt": "2026-12-24T15:49:34.750Z",
   "source": "AirNav Ireland eAIP AIRAC/2026-11-26-AIRAC ENR 4.1 ENR 4.4",
   "effective": "2026-11-26T00:00:00.000Z",
-  "cycleLag": 0,
+  "cycleLag": 1,
   "confirmed": true,
   "resolvedBy": "cycle index, confirmed by the cycle index",
   "lang": "en-IE",

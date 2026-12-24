@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T15:15:22.170Z",
+  "generatedAt": "2026-12-24T15:48:31.620Z",
   "source": "HungaroControl Hungary eAIP 2026-11-26/2026-11-26-AIRAC",
   "effective": "2026-11-26T00:00:00.000Z",
   "edition": "2026-11-26/2026-11-26-AIRAC",
   "base": "https://ais.hungarocontrol.hu/aip/2026-11-26/2026-11-26-AIRAC/",
-  "cycleLag": 0,
+  "cycleLag": 1,
   "confirmed": false,
   "resolvedBy": "path templates",
   "lang": "en-HU",

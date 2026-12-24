@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T15:16:08.466Z",
-  "source": "KANS Kosovo eAIP AIRAC AMDT 12-2026_2026_11_26",
-  "sourceSha256": "88e05a042fce22f6930b923a0c1d4807d7b518cb0f5e170759840783bc8295a6",
-  "effective": "2026-11-26T00:00:00.000Z",
+  "generatedAt": "2026-12-24T15:49:57.433Z",
+  "source": "KANS Kosovo eAIP AIRAC AMDT 13-2026_2026_12_24",
+  "sourceSha256": "03c6598dc34b4427b47f9aba2c7b0f0eb660cc6534f93accf5ceb1e50910ba74",
+  "effective": "2026-12-24T00:00:00.000Z",
   "cycleLag": 0,
   "confirmed": true,
   "resolvedBy": "cycle index, confirmed by the cycle index",

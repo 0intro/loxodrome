@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T15:17:08.457Z",
+  "generatedAt": "2026-12-24T15:51:08.285Z",
   "source": "LFV Sweden eAIP AIRAC AIP AMDT 7-2026_2026_11_26",
   "effective": "2026-11-26T00:00:00.000Z",
   "edition": "AIRAC AIP AMDT 7-2026_2026_11_26",
   "base": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/",
-  "cycleLag": 0,
+  "cycleLag": 1,
   "confirmed": true,
   "resolvedBy": "cycle index, confirmed by the cycle index",
   "lang": "en-GB",

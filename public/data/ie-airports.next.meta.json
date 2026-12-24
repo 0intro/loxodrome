@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-24T15:52:09.194Z",
+  "source": "AirNav Ireland eAIP AIRAC/2027-01-21-AIRAC",
+  "sourceSha256": "bcb72a84f79eb0e50c2f5003945d64507901cc42b81dc0226e2084f70885f7fe",
+  "effective": "2027-01-21T00:00:00.000Z",
+  "ahpCount": 21,
+  "runwayCount": 24,
+  "militaryCount": 0,
+  "radioCount": 66,
+  "transitionAltCount": 10,
+  "phones": {
+    "aerodromes": 20,
+    "entries": 37,
+    "units": {
+      "AD": 30,
+      "ATS": 3,
+      "MET": 4
+    },
+    "refused": {
+      "fax": 3
+    }
+  },
+  "counts": {
+    "large_airport": 3,
+    "medium_airport": 3,
+    "small_airport": 15
+  },
+  "bbox": [
+    -9.654,
+    51.677,
+    -6.036,
+    55.045
+  ],
+  "cycleLag": 0,
+  "confirmed": false,
+  "lang": "en-IE"
+}

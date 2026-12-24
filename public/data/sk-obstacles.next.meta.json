@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T15:17:27.776Z",
-  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_24DEC2026_amdt ENR 5.4",
+  "generatedAt": "2026-12-24T15:52:03.268Z",
+  "source": "LPS SR Slovakia eAIP AIP_SR_EFF_21JAN2027 ENR 5.4",
   "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "effective": "2026-12-24T00:00:00.000Z",
+  "effective": "2027-01-21T00:00:00.000Z",
   "obstacleCount": 133,
   "litCount": 110,
   "skippedNonBaseline": 0,

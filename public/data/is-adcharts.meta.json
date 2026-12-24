@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T15:16:34.323Z",
+  "generatedAt": "2026-12-24T15:50:30.734Z",
   "source": "Avians Iceland eAIP A_11-2026_2026_11_26",
   "effective": "2026-11-26T00:00:00.000Z",
   "edition": "A_11-2026_2026_11_26",
   "base": "https://eaip.avians.is/A_11-2026_2026_11_26/",
-  "cycleLag": 0,
+  "cycleLag": 1,
   "confirmed": true,
   "resolvedBy": "cycle index, confirmed by the cycle index",
   "lang": "en-GB",

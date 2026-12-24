@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-24T15:52:16.515Z",
+  "source": "ALBCONTROL Albania eAIP 21-JAN-2027-A/2027-01-21-AIRAC",
+  "effective": "2027-01-21T00:00:00.000Z",
+  "edition": "21-JAN-2027-A/2027-01-21-AIRAC",
+  "base": "https://www.albcontrol.al/al/aip/21-JAN-2027-A/2027-01-21-AIRAC/",
+  "cycleLag": 0,
+  "confirmed": false,
+  "lang": "en-GB",
+  "aerodromes": 2,
+  "heliports": 0,
+  "withCharts": 2,
+  "withVac": 2,
+  "charts": 25,
+  "byFamily": {
+    "ADC": 2,
+    "AOC": 3,
+    "APDC": 1,
+    "ATCSMAC": 1,
+    "DEP": 2,
+    "GMC": 1,
+    "IAC": 6,
+    "SID": 3,
+    "STAR": 3,
+    "VAC": 3
+  },
+  "linkCheck": "6/6"
+}
