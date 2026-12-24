@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T11:09:05.277Z",
-  "source": "EG_AIP_DS_FULL_20261224.xml",
-  "sourceSha256": "098eb8a97bb7f8627657b73669078c42265474edd7afdb20a136e24b4870c465",
-  "effective": "2026-12-24T00:00:00.000Z",
+  "generatedAt": "2026-12-24T11:48:25.897Z",
+  "source": "EG_AIP_DS_FULL_20270121.xml",
+  "sourceSha256": "da6910f75d1b002bedb2a2ecedb8d6f639324a43ef0a56f4abad909148efb901",
+  "effective": "2027-01-21T00:00:00.000Z",
   "ahpCount": 121,
   "runwayCount": 230,
   "militaryCount": 0,
-  "radioCount": 318,
+  "radioCount": 319,
   "transitionAltCount": 93,
   "phones": {
     "aerodromes": 121,
