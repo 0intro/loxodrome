@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-30T10:49:47.422Z",
-  "effective": "2026-11-26",
+  "generatedAt": "2026-12-24T12:51:03.004Z",
+  "effective": "2026-12-24",
   "aipEffective": "2026-11-26",
   "source": {
     "site": "https://www.sia.aviation-civile.gouv.fr",
-    "plates": "https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_26_NOV_2026/Atlas-VAC/",
+    "plates": "https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_24_DEC_2026/Atlas-VAC/",
     "dataset": "fr-adcharts.json",
     "airports": "fr-airports.json"
   },
   "plates": {
     "plates": 419,
     "missing": 0,
-    "withItem": 416,
+    "withItem": 417,
     "withFailure": 45
   },
   "phones": {
@@ -26,7 +26,7 @@
       "TWR": 51
     },
     "refused": {
-      "fax": 38
+      "fax": 37
     }
   },
   "agreement": {
