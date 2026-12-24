@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T23:20:56.994Z",
-  "source": "ED_Airspace_StrokedBorders_2026-11-26_2026-12-24_revision.xml+ED_AirportHeliport_2026-11-26_2026-12-24_revision.xml+ED_Runway_2026-11-26_2026-12-24_revision.xml (+4 more)",
-  "sourceSha256": "df1d06564fc4ff94ce64c95841df68d437a5a467d91a953d1b1ceea080161881",
-  "effective": "2026-12-24T00:00:00.000Z",
-  "navaidCount": 5369,
+  "generatedAt": "2026-12-24T14:15:31.953Z",
+  "source": "ED_Airspace_StrokedBorders_2026-12-24_2027-01-21_revision.xml+ED_AirportHeliport_2026-12-24_2027-01-21_revision.xml+ED_Runway_2026-12-24_2027-01-21_revision.xml (+4 more)",
+  "sourceSha256": "84265f2bf836fa7aff31f764b665b6798c0676546122b7eba4f53c158c5cda83",
+  "effective": "2027-01-21T00:00:00.000Z",
+  "navaidCount": 5354,
   "skippedNonBaseline": 0,
   "unresolvedXlinks": 322,
   "counts": {
@@ -12,13 +12,13 @@
     "ILS-DME": 51,
     "LOC": 80,
     "MKR": 42,
-    "NDB": 21,
+    "NDB": 19,
     "TACAN": 2,
-    "VFR_REPORTING_POINT": 3715,
-    "VOR": 42,
-    "VOR-DME": 37,
+    "VFR_REPORTING_POINT": 3709,
+    "VOR": 39,
+    "VOR-DME": 34,
     "VORTAC": 1,
-    "WAYPOINT": 1222
+    "WAYPOINT": 1221
   },
   "bbox": [
     5.815,

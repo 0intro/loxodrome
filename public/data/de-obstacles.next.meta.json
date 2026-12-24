@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-10T23:20:56.600Z",
-  "source": "ED_Airspace_StrokedBorders_2026-11-26_2026-12-24_revision.xml+ED_AirportHeliport_2026-11-26_2026-12-24_revision.xml+ED_Runway_2026-11-26_2026-12-24_revision.xml (+4 more)",
-  "sourceSha256": "df1d06564fc4ff94ce64c95841df68d437a5a467d91a953d1b1ceea080161881",
-  "effective": "2026-12-24T00:00:00.000Z",
-  "obstacleCount": 26343,
-  "litCount": 25736,
+  "generatedAt": "2026-12-24T14:15:31.541Z",
+  "source": "ED_Airspace_StrokedBorders_2026-12-24_2027-01-21_revision.xml+ED_AirportHeliport_2026-12-24_2027-01-21_revision.xml+ED_Runway_2026-12-24_2027-01-21_revision.xml (+4 more)",
+  "sourceSha256": "84265f2bf836fa7aff31f764b665b6798c0676546122b7eba4f53c158c5cda83",
+  "effective": "2027-01-21T00:00:00.000Z",
+  "obstacleCount": 26409,
+  "litCount": 25805,
   "skippedNonBaseline": 0,
-  "multiPartObstacles": 4410,
+  "multiPartObstacles": 4427,
   "skippedTooShort": 0,
   "unknownTypes": [
     "OTHER:CABLE_ABOVE_VALLEY_BOTTOM",
     "OTHER:DUMP"
   ],
   "counts": {
-    "antenna": 243,
+    "antenna": 242,
     "bridge": 5,
     "building": 250,
     "cable": 367,
-    "chimney": 307,
+    "chimney": 305,
     "crane": 45,
     "other": 74,
-    "pylon": 39,
+    "pylon": 40,
     "silo": 2,
     "tower": 234,
-    "windturbine": 24777
+    "windturbine": 24845
   },
   "bbox": [
     5.744,

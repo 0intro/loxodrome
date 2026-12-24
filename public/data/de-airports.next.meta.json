@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-10T23:20:56.773Z",
-  "source": "ED_Airspace_StrokedBorders_2026-11-26_2026-12-24_revision.xml+ED_AirportHeliport_2026-11-26_2026-12-24_revision.xml+ED_Runway_2026-11-26_2026-12-24_revision.xml (+4 more)",
-  "sourceSha256": "df1d06564fc4ff94ce64c95841df68d437a5a467d91a953d1b1ceea080161881",
-  "effective": "2026-12-24T00:00:00.000Z",
-  "ahpCount": 1580,
+  "generatedAt": "2026-12-24T14:15:31.722Z",
+  "source": "ED_Airspace_StrokedBorders_2026-12-24_2027-01-21_revision.xml+ED_AirportHeliport_2026-12-24_2027-01-21_revision.xml+ED_Runway_2026-12-24_2027-01-21_revision.xml (+4 more)",
+  "sourceSha256": "84265f2bf836fa7aff31f764b665b6798c0676546122b7eba4f53c158c5cda83",
+  "effective": "2027-01-21T00:00:00.000Z",
+  "ahpCount": 1585,
   "runwayCount": 854,
   "militaryCount": 7,
   "radioCount": 868,
   "transitionAltCount": 62,
   "phones": {
     "aerodromes": 763,
-    "entries": 1383,
+    "entries": 1381,
     "units": {
-      "AD": 1372,
+      "AD": 1370,
       "AFIS": 4,
       "ATIS": 1,
       "FIS": 4,
@@ -21,10 +21,10 @@
   },
   "counts": {
     "closed": 3,
-    "heliport": 458,
+    "heliport": 459,
     "large_airport": 21,
     "medium_airport": 55,
-    "small_airport": 1043
+    "small_airport": 1047
   },
   "bbox": [
     6.044,
