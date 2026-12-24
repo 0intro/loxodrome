@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-17T10:47:14.302Z",
-  "effective": "2026-11-26",
-  "source": "https://aeronav.faa.gov/d-tpp/2612/xml_data/d-TPP_Metafile.xml",
-  "cycle": "2612",
-  "base": "https://aeronav.faa.gov/d-tpp/2612/",
+  "generatedAt": "2026-12-24T11:11:13.441Z",
+  "effective": "2026-12-24",
+  "source": "https://aeronav.faa.gov/d-tpp/2613/xml_data/d-TPP_Metafile.xml",
+  "cycle": "2613",
+  "base": "https://aeronav.faa.gov/d-tpp/2613/",
   "airports": 3195,
-  "charts": 24013,
+  "charts": 24012,
   "byFamily": {
-    "ADC": 925,
-    "IAC": 11049,
-    "MISC": 5766,
-    "SID": 3244,
-    "STAR": 3029
+    "ADC": 932,
+    "IAC": 11035,
+    "MISC": 5764,
+    "SID": 3241,
+    "STAR": 3040
   }
 }
