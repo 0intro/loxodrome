@@ -1,16 +1,15 @@
 {
-  "generatedAt": "2026-12-24T14:09:55.024Z",
-  "source": "Austro Control eAIP https://eaip.austrocontrol.at/lo/261225",
-  "effective": "2026-12-25T00:00:00.000Z",
-  "validUntil": "2027-01-20",
-  "edition": "261225",
-  "base": "https://eaip.austrocontrol.at/lo/261225/",
+  "generatedAt": "2026-12-31T14:46:22.344Z",
+  "source": "Austro Control eAIP https://eaip.austrocontrol.at/lo/270121",
+  "effective": "2027-01-21T00:00:00.000Z",
+  "edition": "270121",
+  "base": "https://eaip.austrocontrol.at/lo/270121/",
   "aerodromes": 55,
   "heliports": 17,
-  "withCharts": 27,
-  "charts": 175,
+  "withCharts": 28,
+  "charts": 179,
   "byFamily": {
-    "ADC": 24,
+    "ADC": 26,
     "AOC": 17,
     "APDC": 2,
     "ATCSMAC": 8,
@@ -19,7 +18,7 @@
     "PATC": 7,
     "SID": 29,
     "STAR": 14,
-    "VAC": 23
+    "VAC": 25
   },
   "unknownChartNumbers": []
 }
