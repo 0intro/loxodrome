@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-24T11:06:45.649Z",
+  "generatedAt": "2026-12-31T11:49:19.643Z",
   "source": {
     "site": "https://www.sia.aviation-civile.gouv.fr",
     "pdfBase": "https://www.sia.aviation-civile.gouv.fr/media/store/documents/file/",
     "listingShas": {
       "car-sam-nam": "160a94eee8da0074eaa5fde48a55e240d95c317dbfa824418c4dc52f1a087d12",
-      "metropole": "cd439fff705649d416f116217483d73f16284a7cf2b230cb2c34df7053aedc74",
+      "metropole": "8b09697d32ecb64bfecf0ca4ad41daef999f409d66e15afb6c8c6e044dda02e2",
       "pac-n": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "pac-p": "f30c02910907515f644a0358446daca2cd8217781ec5a77103011847b49b4d34",
       "run": "ad91470abe36006c68752e798af6deef3373bca398e97f58fb046fe2c714204f"
     }
   },
   "total": 301,
-  "active": 102,
-  "upcoming": 23,
+  "active": 101,
+  "upcoming": 22,
   "withGeometry": 234,
   "withVertical": 233,
   "withEnglish": 301,
   "withContacts": 231,
   "withPenetration": 246,
-  "withManager": 224,
-  "withPhones": 91,
-  "polygon": 150,
+  "withManager": 225,
+  "withPhones": 89,
+  "polygon": 151,
   "circle": 15,
-  "mixed": 69,
+  "mixed": 68,
   "none": 67,
   "byRegion": {
     "car-sam-nam": 3,
@@ -32,10 +32,10 @@
     "pac-p": 4,
     "run": 4
   },
-  "pdfFetched": 8,
-  "pdfCached": 115,
+  "pdfFetched": 1,
+  "pdfCached": 120,
   "parseErrors": 0,
   "popplerFallback": 11,
-  "retained": 178,
+  "retained": 180,
   "parserVersion": 72
 }
