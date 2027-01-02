@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-03T01:14:41.211Z",
-  "placeCount": 106136,
+  "generatedAt": "2027-01-02T09:44:16.518Z",
+  "placeCount": 106283,
   "sources": {
     "ign": {
       "name": "IGN ADMIN EXPRESS COG",
       "url": "https://data.geopf.fr/wfs/ows",
       "licence": "Licence Ouverte 2.0",
       "licenceUrl": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
-      "sha256": "1b3c6fd28467c17ad8fb63240dc44d78577cb88a6da3c392849bc513ec1e1cb6"
+      "sha256": "545b764cce65f0f703edc67874fe9e1c9302daab66118e05b2ecb2048fa2c266"
     },
     "geonames": {
       "name": "GeoNames",
       "url": "https://www.geonames.org/",
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "sha256": "7c7ebd11e95ba991ff184c1e80ccf91abb0e45e6d3a95ddf17fe2e046e21b69d",
-      "date": "2026-12-02"
+      "sha256": "7a7030fd37389fb6fdacdfaba928c2c19bc8cef79a66a9a953465e58a983acaa",
+      "date": "2027-01-01"
     }
   },
   "countries": {
@@ -142,7 +142,7 @@
     },
     "cz": {
       "source": "geonames",
-      "rows": 1480,
+      "rows": 1479,
       "minPop": 1000,
       "bbox": [
         12.176,
@@ -153,7 +153,7 @@
     },
     "de": {
       "source": "geonames",
-      "rows": 7303,
+      "rows": 7309,
       "minPop": 1000,
       "bbox": [
         5.96,
@@ -186,7 +186,7 @@
     },
     "es": {
       "source": "geonames",
-      "rows": 6930,
+      "rows": 6934,
       "minPop": 1000,
       "bbox": [
         -18.004,
@@ -255,7 +255,7 @@
     },
     "ge": {
       "source": "geonames",
-      "rows": 181,
+      "rows": 182,
       "minPop": 1000,
       "bbox": [
         40.044,
@@ -343,7 +343,7 @@
     },
     "hu": {
       "source": "geonames",
-      "rows": 963,
+      "rows": 1024,
       "minPop": 1000,
       "bbox": [
         16.274,
@@ -464,10 +464,10 @@
     },
     "md": {
       "source": "geonames",
-      "rows": 147,
+      "rows": 199,
       "minPop": 1000,
       "bbox": [
-        27.078,
+        26.728,
         45.482,
         30.096,
         48.44
@@ -497,7 +497,7 @@
     },
     "mk": {
       "source": "geonames",
-      "rows": 196,
+      "rows": 197,
       "minPop": 1000,
       "bbox": [
         20.522,
@@ -563,7 +563,7 @@
     },
     "no": {
       "source": "geonames",
-      "rows": 529,
+      "rows": 530,
       "minPop": 1000,
       "bbox": [
         4.715,
@@ -640,7 +640,7 @@
     },
     "ro": {
       "source": "geonames",
-      "rows": 4497,
+      "rows": 4498,
       "minPop": 1000,
       "bbox": [
         20.317,
@@ -662,7 +662,7 @@
     },
     "se": {
       "source": "geonames",
-      "rows": 812,
+      "rows": 814,
       "minPop": 1000,
       "bbox": [
         11.171,
@@ -684,7 +684,7 @@
     },
     "sk": {
       "source": "geonames",
-      "rows": 614,
+      "rows": 633,
       "minPop": 1000,
       "bbox": [
         16.849,
@@ -797,12 +797,12 @@
       "noPosition": 6
     },
     "geonames": {
-      "belowFloor": 22169,
-      "duplicate": 13,
+      "belowFloor": 22300,
+      "duplicate": 14,
       "historical": 15,
       "noPosition": 0,
       "notPopulated": 0,
-      "section": 3760
+      "section": 3799
     }
   }
 }
